@@ -18,5 +18,14 @@ Edit the last line of the code according to your search terms and music album fo
 ```bash
 python metabuilder.py
 ```
-## Advice
+### Arguments
+The program takes exactly three positional arguments:
+```
+"album name" "artist name" "path/to/album/folder/in/your/computer"
+```
+Example of usage:
+```bash
+metabuilder "Harmony from Discord" "QWER" "MyCDMusic/QWER/HarmonyFromDiscord"
+```
+## Notes
 Works well with VLC media player. Windows Media Player also reads metadata excepts for album cover (you can set it manually by copying the image from the web, right click on the album and select "Paste album art"). Known issue: Hangeul (Korean written characters) is not supported on Windows Properties window and Windows Media Player, but it is displayed correctly on VLC.
