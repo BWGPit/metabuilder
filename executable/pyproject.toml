@@ -1,0 +1,6 @@
+[project]
+name = "metabuilder"
+dependencies = ["typer", "requests", "typing_extensions", "discogs_client", "pytaglib"]
+dynamic = ["version"]
+[project.scripts]
+metabuilder = "files.cli:app"

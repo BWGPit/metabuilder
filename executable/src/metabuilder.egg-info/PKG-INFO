@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: metabuilder
+Version: 0.0.0
+Requires-Dist: typer
+Requires-Dist: requests
+Requires-Dist: typing_extensions
+Requires-Dist: discogs_client
+Requires-Dist: pytaglib

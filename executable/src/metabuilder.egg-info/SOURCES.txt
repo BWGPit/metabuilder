@@ -1,0 +1,11 @@
+pyproject.toml
+src/files/__init__.py
+src/files/__main__.py
+src/files/cli.py
+src/files/metabuilder.py
+src/metabuilder.egg-info/PKG-INFO
+src/metabuilder.egg-info/SOURCES.txt
+src/metabuilder.egg-info/dependency_links.txt
+src/metabuilder.egg-info/entry_points.txt
+src/metabuilder.egg-info/requires.txt
+src/metabuilder.egg-info/top_level.txt
